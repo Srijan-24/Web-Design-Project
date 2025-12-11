@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Login</h1>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="trainers.html">Trainers</a>
+    <a href="schedule.html">Class Schedule</a>
+    <a href="membership.html">Membership</a>
+    <a href="login.html">Login</a>
+</nav>
+
+<div class="center-box">
+    <form name="loginform" class="loginform">
+        <label>Username</label><br>
+        <input type="text" id="username" placeholder="Username"> <br>
+
+        <label>Password</label><br>
+        <input type="password" id="password" placeholder="Password">
+
+        <br><br>
+        <button onclick="validateLogin()">Login</button>
+
+        <p id="errorMessage" class="error"></p>
+    </form>
+</div>
+
+
+
+    <script>
+        function validateLogin() {
+            
+            var user = document.loginform.username.value; 
+            var pass = document.loginform.password.value;
+                 
+            
+            if (user === "Srijan" && pass === "11111") {
+                alert("Login Successful! Welcome.");
+            } else {
+                alert("Invalid Username or Password!");
+            }
+        }
+    </script>
+
+</body>
+</html>
